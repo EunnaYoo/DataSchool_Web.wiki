@@ -1,6 +1,6 @@
 ## News Menu Dev.  
 0. News form  
-![](C:\Users\Playdata\Downloads\News.png)
+![News](C:\Users\Playdata\Downloads\News.png)
 1. Requirement  
     - Page Title
     - Menu
