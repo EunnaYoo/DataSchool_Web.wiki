@@ -7,5 +7,5 @@
     - News Page
   
 2. Skill Set
-    - Web Crawling
-    - Move Page → Javascript?
+    - Web Crawling for naver news
+    - Servlet / JSP / CSS / JavaScript
